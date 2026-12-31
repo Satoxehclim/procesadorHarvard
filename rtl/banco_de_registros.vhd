@@ -30,7 +30,7 @@ begin
         end if;
     end process;
 
-    process (read_reg)
+    process(read_reg, registros, direccion_A, direccion_B)
     begin
         if read_reg = '1' then
             dato_A <= registros(to_integer(unsigned(direccion_A)));
