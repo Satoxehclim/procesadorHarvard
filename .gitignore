@@ -1,0 +1,37 @@
+# Artefactos generados por GHDL / simulacion VHDL
+build/
+work/
+*.cf
+*.o
+*.ghw
+*.vcd
+*.fst
+*.gtkw
+tb_procesador_harvard
+e~*
+
+# Artefactos comunes de herramientas de simulacion / sintesis FPGA
+*.vvp
+*.out
+*.log
+*.jou
+*.str
+db/
+incremental_db/
+output_files/
+simulation/
+*.cache/
+*.runs/
+*.sim/
+*.hw/
+*.ip_user_files/
+obj_dir/
+
+# Temporales de sistema operativo y editores
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
