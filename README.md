@@ -269,8 +269,6 @@ gtkwave build/procesador_harvard.ghw
 
 ---
 
-## Trabajo futuro / `[PENDIENTE]`
+## Autoría
 
-- `[PENDIENTE]` Especificación de placa FPGA objetivo y archivo de restricciones de pines/reloj para síntesis física.
-- `[PENDIENTE]` Ensamblador o script auxiliar para traducir programas en lenguaje ensamblador propio al formato binario de [`programs/datos.bin`](programs/datos.bin).
-- `[PENDIENTE]` Testbenches unitarios con aserciones automáticas (`assert`) por cada módulo (ALU, banco de registros, saltos condicionales y acceso a RAM).
+Desarrollado por **[@Satoxehclim](https://github.com/Satoxehclim)** como material didáctico de apoyo para asesorías de **Arquitectura de Computadoras** en la **UAM Azcapotzalco**.
