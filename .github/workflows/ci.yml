@@ -1,0 +1,35 @@
+name: VHDL CI (GHDL)
+
+on:
+  push:
+    branches: [main, "chore/**"]
+  pull_request:
+    branches: [main]
+
+jobs:
+  build-and-simulate:
+    name: Analyze, Elaborate & Simulate (GHDL)
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Install GHDL
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ghdl
+
+      - name: Show GHDL version
+        run: ghdl --version
+
+      - name: Analyze & Elaborate VHDL
+        run: make elaborate
+
+      - name: Run Testbench Simulation
+        run: make sim STOP_TIME=200ns
+
+      - name: Verify Waveform Output
+        run: |
+          test -s build/procesador_harvard.vcd
+          test -s build/procesador_harvard.ghw
